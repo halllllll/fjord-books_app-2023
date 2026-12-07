@@ -1,15 +1,15 @@
 ja:
   link:
-    new_book: 本を追加
-    detail_book: 本の詳細
-    edit_book: 編集する
+    new: "%{model}を追加"
+    detail: "%{model}の詳細"
+    edit: "%{model}を編集する"
     list_books: 一覧へ戻る
   helpers:
     submit:
-      create: 登録
-      update: 更新
+      create: "%{model}を登録"
+      update: "%{model}を更新"
   label:
-    destroy_book: 削除
+    destroy: "%{model}を削除"
   messages:
     create: "%{model}を作成しました"
     delete: "%{model}を削除しました"
