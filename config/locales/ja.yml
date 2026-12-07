@@ -1,7 +1,7 @@
 ja:
   link:
     new_book: 本を追加
-    detail_book: 詳細をみる
+    detail_book: 本の詳細
     edit_book: 編集する
     list_books: 一覧へ戻る
   helpers:
@@ -10,12 +10,13 @@ ja:
       update: 更新
   label:
     destroy_book: 削除
-  books:
-    create: 作成しました
-    delete: 削除しました
-    update: 更新しました
-
+  messages:
+    create: "%{model}を作成しました"
+    delete: "%{model}を削除しました"
+    update: "%{model}を更新しました"
   activerecord:
+    models:
+      book: 本
     attributes:
       book:
         title: タイトル

@@ -32,7 +32,7 @@
 en:
   link:
     new_book: "New book"
-    detail_book: "Detail Book"
+    detail_book: "Detail book"
     edit_book: "Edit this book"
     list_books: "Back to books"
   helpers:
@@ -40,13 +40,14 @@ en:
       create: "Crete Book"
       update: "Update Book"
   label:
-    destroy_book: "Destroy this book"
-  books:
-    create: "Book was successfully created."
-    delete: "Book was successfully destroyed."
-    update: "Book was successfully updated."
-
+    destroy_book: "Delete this book"
+  messages:
+      create: "%{model} was successfully created."
+      delete: "%{model} was successfully deleted."
+      update: "%{model} was successfully updated"
   activerecord:
+    models:
+      book: Book
     attributes:
       book:
         title: Title
