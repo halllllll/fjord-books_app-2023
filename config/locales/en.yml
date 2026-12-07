@@ -34,7 +34,7 @@ en:
     new: "New %{model}"
     detail: "Detail %{model}"
     edit: "Edit this %{model}"
-    list_books: "Back to books" # TODO：複数形
+    list: "Back to %{model}"
   helpers:
     submit:
       create: "Create %{model}"
@@ -47,7 +47,9 @@ en:
       update: "%{model} was successfully updated"
   activerecord:
     models:
-      book: Book
+      book:
+        one: Book
+        other: Books
     attributes:
       book:
         title: Title

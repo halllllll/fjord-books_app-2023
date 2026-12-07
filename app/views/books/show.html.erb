@@ -6,6 +6,6 @@
 
 <nav class="page-nav">
   <%= link_to t('link.edit', model: Book.model_name.human), edit_book_path(@book) %> |
-  <%= link_to t("link.list_books"), books_path %>
+  <%= link_to t('link.list', model: Book.model_name.human(count: 2)), books_path %>
   <%= button_to t('label.destroy', model: Book.model_name.human), @book, method: :delete %>
 </nav>

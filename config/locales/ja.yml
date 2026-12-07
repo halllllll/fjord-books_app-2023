@@ -3,7 +3,7 @@ ja:
     new: "%{model}を追加"
     detail: "%{model}の詳細"
     edit: "%{model}を編集する"
-    list_books: 一覧へ戻る
+    list: "%{model}の一覧に戻る"
   helpers:
     submit:
       create: "%{model}を登録"
