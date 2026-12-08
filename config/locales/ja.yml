@@ -1,0 +1,25 @@
+ja:
+  link:
+    new: "%{model}を追加"
+    detail: "%{model}の詳細"
+    edit: "%{model}を編集する"
+    list: "%{model}の一覧に戻る"
+  helpers:
+    submit:
+      create: "%{model}を登録"
+      update: "%{model}を更新"
+  label:
+    destroy: "%{model}を削除"
+  messages:
+    create: "%{model}を作成しました"
+    delete: "%{model}を削除しました"
+    update: "%{model}を更新しました"
+  activerecord:
+    models:
+      book: 本
+    attributes:
+      book:
+        title: タイトル
+        memo: メモ
+        author: 著者
+        picture: 書影
