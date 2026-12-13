@@ -48,7 +48,7 @@ en:
   messages:
       create: "%{model} was successfully created."
       delete: "%{model} was successfully deleted."
-      update: "%{model} was successfully updated"
+      update: "%{model} was successfully updated."
   activerecord:
     models:
       book:
