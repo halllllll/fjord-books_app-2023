@@ -44,10 +44,10 @@ en:
       create: "Create %{model}"
       update: "Update %{model}"
   label:
-    destroy: "Delete this %{model}"
+    destroy: "Destroy this %{model}"
   messages:
       create: "%{model} was successfully created."
-      delete: "%{model} was successfully deleted."
+      delete: "%{model} was successfully destroyed."
       update: "%{model} was successfully updated."
   activerecord:
     models:
