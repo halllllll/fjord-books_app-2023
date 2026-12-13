@@ -1,4 +1,8 @@
 ja:
+  heading:
+    home_title: "%{model}の一覧"
+    new_title: "%{model}の新規登録"
+    edit_title: "%{model}の編集"
   link:
     new: "%{model}を追加"
     detail: "%{model}の詳細"
