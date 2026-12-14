@@ -30,4 +30,33 @@
 # available at https://guides.rubyonrails.org/i18n.html.
 
 en:
-  hello: "Hello world"
+  heading:
+    home_title: "%{model}"
+    new_title: "New %{model}"
+    edit_title: "Editing %{model}"
+  link:
+    new: "New %{model}"
+    detail: "Detail %{model}"
+    edit: "Edit this %{model}"
+    list: "Back to %{model}"
+  helpers:
+    submit:
+      create: "Create %{model}"
+      update: "Update %{model}"
+  label:
+    destroy: "Destroy this %{model}"
+  messages:
+      create: "%{model} was successfully created."
+      delete: "%{model} was successfully destroyed."
+      update: "%{model} was successfully updated."
+  activerecord:
+    models:
+      book:
+        one: Book
+        other: Books
+    attributes:
+      book:
+        title: Title
+        memo: Memo
+        author: Author
+        picture: Picture
