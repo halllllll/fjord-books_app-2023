@@ -12,9 +12,9 @@
 
   <body class="<%= params[:action] %>">
     <% if user_signed_in? %>
-      Logged in as <strong><%= current_user.email %></strong>.
-      <%= link_to "Edit profile", edit_user_registration_path %> |
-      <%= link_to "Logout", destroy_user_session_path, data: { turbo_method: :delete } %>
+      <%= t('views.session.logged_in_as', name: current_user.email) %>
+      <%= link_to t("views.label.link.edit_profile"), edit_user_registration_path %> |
+      <%= link_to t("views.label.link.user_logout"), destroy_user_session_path, data: { turbo_method: :delete } %>
     <% end %>
     <%= yield %>
   </body>
