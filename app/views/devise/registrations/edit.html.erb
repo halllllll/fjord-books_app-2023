@@ -30,6 +30,11 @@
     <p><%= f.password_field :current_password, autocomplete: "current-password" %></p>
   </div>
 
+  <div class="field">
+    <p><%= f.label :zipcode %></p>
+    <p><%= f.text_field :zipcode %></p>
+  </div>
+
   <div class="actions">
     <%= f.submit t('.update') %>
   </div>
