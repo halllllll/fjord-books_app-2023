@@ -9,7 +9,12 @@
     <strong><%= User.human_attribute_name(:name) %>:</strong>
     <%= user.name %>
   </p>
-
+  <% if user.avatar.attached? %>
+    <p>
+      <strong><%= User.human_attribute_name(:avatar) %>:</strong>
+      <%= image_tag user.avatar %>
+    </p>
+  <% end %>
   <p>
     <strong><%= User.human_attribute_name(:postal_code) %>:</strong>
     <%= user.postal_code %>
