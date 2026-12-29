@@ -200,6 +200,12 @@ ja:
       previous: '‹ 前'
       next: '次 ›'
       truncate: '…'
+    session:
+      logged_in_as: "%{name} でログイン中"
+    label:
+      link:
+        edit_profile: '編集'
+        user_logout: 'ログアウト'
   controllers:
     common:
       notice_create: "%{name}が作成されました。"
